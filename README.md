@@ -46,7 +46,7 @@ semiconductor-portfolio/
 ## Setup
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/gabriellesesay/semiconductor-portfolio.git
 cd semiconductor-portfolio
 pip install -r requirements.txt
 ```
