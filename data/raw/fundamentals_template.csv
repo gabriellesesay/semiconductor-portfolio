@@ -1,0 +1,21 @@
+ticker,name,pe_ratio,revenue_growth,gross_margin,debt_to_equity
+NVDA,NVIDIA,65.2,1.22,0.75,0.17
+TSM,Taiwan Semiconductor,28.4,0.30,0.56,0.24
+ASML,ASML Holding,34.1,0.02,0.51,0.44
+AMD,Advanced Micro Devices,45.8,0.14,0.47,0.05
+INTC,Intel,-12.3,-0.08,0.32,0.51
+QCOM,Qualcomm,17.6,0.09,0.55,0.68
+AVGO,Broadcom,38.9,0.44,0.66,1.05
+MU,Micron Technology,22.1,0.62,0.34,0.31
+TXN,Texas Instruments,29.7,-0.11,0.58,0.85
+AMAT,Applied Materials,24.5,0.07,0.47,0.42
+LRCX,Lam Research,26.8,0.20,0.48,0.55
+KLAC,KLA Corporation,29.3,0.25,0.61,1.10
+ADI,Analog Devices,32.6,-0.20,0.58,0.32
+MRVL,Marvell Technology,60.4,0.06,0.50,0.35
+ON,ON Semiconductor,16.9,-0.14,0.42,0.20
+NXPI,NXP Semiconductors,21.3,0.03,0.57,0.60
+STM,STMicroelectronics,14.7,-0.25,0.38,0.15
+SWKS,Skyworks Solutions,15.2,-0.18,0.45,0.10
+MCHP,Microchip Technology,-8.5,-0.30,0.60,1.20
+ARM,Arm Holdings,105.6,0.21,0.96,0.02
