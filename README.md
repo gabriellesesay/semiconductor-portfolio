@@ -1,6 +1,6 @@
 # Semiconductor Equity Screening and Portfolio Optimisation
 
-A Python project that screens a universe of ~20 publicly listed semiconductor
+A Python project that screens 20 publicly listed semiconductor
 companies against a set of fundamental criteria, then constructs an optimised
 portfolio from the shortlist using mean-variance (Markowitz) optimisation.
 
